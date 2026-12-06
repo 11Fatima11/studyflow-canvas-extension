@@ -1,9 +1,13 @@
 # 🎓 StudyFlow
 ### AI study assistant for Canvas
 
-StudyFlow is a Chrome extension that adds AI study tools to Canvas LMS. Open any lecture file and generate summaries, quizzes, flashcards, active recall sessions, and Feynman-style explanations. The AI runs locally on your laptop through Ollama, so your course files are never sent to a cloud AI service. Optional Notion export is the only feature that sends data off your device.
+StudyFlow is a Chrome extension that adds AI study tools to Canvas LMS. Open any lecture file and generate summaries, quizzes, flashcards, active recall sessions, and Feynman-style explanations.
+
+🔒 The AI runs locally on your laptop through Ollama, so your course files are never sent to a cloud AI service. Optional Notion export is the only feature that sends data off your device.
+
 ---
-![StudyFlow in action](Screenshot.png)
+
+![StudyFlow in action](docs/screenshot.png)
 
 ---
 ## ✨ What it does
