@@ -1,10 +1,7 @@
 # 🎓 StudyFlow
-### AI-powered study assistant built into Canvas
+### AI study assistant for Canvas
 
-StudyFlow is a Chrome extension that brings AI study tools directly into Canvas — the learning platform used at Thomas More. Load any lecture file and instantly get summaries, quizzes, flashcards, active recall sessions, and Feynman-style explanations. Everything runs locally on your laptop using Ollama, so your data never leaves your device.
-
-> Built as a first-year student project using Claude Sonnet 4.6 and Ollama.
-
+StudyFlow is a Chrome extension that adds AI study tools to Canvas LMS. Open any lecture file and generate summaries, quizzes, flashcards, active recall sessions, and Feynman-style explanations. The AI runs locally on your laptop through Ollama, so your course files are never sent to a cloud AI service. Optional Notion export is the only feature that sends data off your device.
 ---
 ![StudyFlow in action](Screenshot.png)
 
@@ -234,12 +231,11 @@ StudyFlow-MAC-Win-main/
 ```
 ## 🛠️ Built with
 
-- [Claude Sonnet 4.6](https://anthropic.com) — AI code generation and iteration
-- [Ollama](https://ollama.com) — local AI model runner
-- [PDF.js](https://mozilla.github.io/pdf.js/) — PDF extraction
-- [Mammoth.js](https://github.com/mwilliamson/mammoth.js) — Word document extraction
-- [JSZip](https://stuk.github.io/jszip/) — PowerPoint and Excel extraction
+- [Chrome Extensions (Manifest V3)](https://developer.chrome.com/docs/extensions/mv3/): extension framework
+- [Ollama](https://ollama.com): local AI model runner
+- [PDF.js](https://mozilla.github.io/pdf.js/): PDF extraction
+- [Mammoth.js](https://github.com/mwilliamson/mammoth.js): Word document extraction
+- [JSZip](https://stuk.github.io/jszip/): PowerPoint and Excel extraction
+- [Notion API](https://developers.notion.com): optional export to Notion
 
----
-
-*Built for Thomas More University College students.*
+**Development:** built with help from [Claude](https://claude.ai) (Anthropic) for code generation and iteration.
