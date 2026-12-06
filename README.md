@@ -7,7 +7,7 @@ StudyFlow is a Chrome extension that adds AI study tools to Canvas LMS. Open any
 
 ---
 
-![StudyFlow in action](docs/screenshot.png)
+![StudyFlow in action](Screenshot.png)
 
 ---
 ## ✨ What it does
